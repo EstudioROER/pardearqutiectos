@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Visión de Desarrollo - Terreno Peñablanca | PARDE Arquitectos</title>
+    <title>Caso Real: Dossier Comercial Terreno Peñablanca | PARDE Arquitectos</title>
+    <meta name="description" content="Ejemplo real de Dossier Comercial Interactivo y Estudio de Cabida 3D desarrollado por PARDE Arquitectos para un terreno en Peñablanca, Villa Alemana (326 unidades proyectadas).">
+    <link rel="canonical" href="https://www.pardearquitectos.com/ejemplo_demo/3_Dossier_Web_Interactivo/dossier-penablanca.html">
+    <link rel="icon" type="image/png" href="../../img/logo_isotype.png">
     <link rel="stylesheet" href="parde_estilos.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -13,7 +16,7 @@
         .dossier-header .logo h1 { color: white; }
         .dossier-header .logo span { border-color: rgba(255,255,255,0.2); }
         
-        .property-hero { position: relative; height: 80vh; min-height: 600px; display: flex; align-items: flex-end; padding-bottom: 120px; }
+        .property-hero { position: relative; min-height: 620px; display: flex; align-items: flex-end; padding-top: 120px; padding-bottom: 120px; }
         .property-hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
         .property-hero-bg img { width: 100%; height: 100%; object-fit: cover; }
         .property-hero-bg::after { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.1) 100%); }
@@ -190,35 +193,35 @@
             background-color: #1a1a1a;
         }
         
-        /* Welcome Toast */
+        /* Welcome Toast — positioned cleanly at top-center below header so it never collides with bottom action buttons */
         .demo-toast {
             position: fixed;
-            bottom: 30px;
+            top: 86px;
             left: 50%;
             transform: translateX(-50%);
-            background: rgba(26, 26, 26, 0.95);
+            background: rgba(26, 26, 26, 0.94);
             backdrop-filter: blur(10px);
             color: white;
-            padding: 12px 25px;
+            padding: 10px 20px;
             border-radius: 40px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            z-index: 9999;
-            border: 1px solid rgba(255,255,255,0.1);
-            animation: slideUpToast 1s forwards;
+            box-shadow: 0 10px 26px rgba(0,0,0,0.28);
+            z-index: 950;
+            border: 1px solid rgba(255,255,255,0.14);
             display: flex;
             align-items: center;
-            gap: 12px;
-            white-space: nowrap;
+            gap: 10px;
+            max-width: calc(100vw - 32px);
         }
-        .demo-toast p { margin: 0; font-size: 0.95rem; }
-        .demo-toast p strong { color: #8A9A77; font-weight: 600; }
-        .demo-toast .close-btn { color: #888; cursor: pointer; margin-left: 10px; font-size: 1.1rem; transition: color 0.3s; }
+        .demo-toast p { margin: 0; font-size: 0.88rem; }
+        .demo-toast p strong { color: #B4C7A1; font-weight: 600; }
+        .demo-toast .close-btn { color: #bbb; cursor: pointer; margin-left: 6px; font-size: 1rem; transition: color 0.3s; flex-shrink: 0; }
         .demo-toast .close-btn:hover { color: white; }
-        .demo-toast i.icon { color: #8A9A77; font-size: 1.1rem; }
-        
-        @keyframes slideUpToast {
-            from { bottom: -100px; opacity: 0; }
-            to { bottom: 30px; opacity: 1; }
+        .demo-toast i.icon { color: #B4C7A1; font-size: 1rem; flex-shrink: 0; }
+
+        @media (max-width: 768px) {
+            .demo-toast { top: auto; bottom: 82px; padding: 8px 14px; font-size: 0.8rem; }
+            .demo-toast p { font-size: 0.8rem; }
+            .property-hero { padding-bottom: 110px; }
         }
     </style>
 
@@ -227,21 +230,20 @@
 
     <div class="demo-toast" id="demoToast">
         <i class="fa-solid fa-eye icon"></i>
-        <p><strong>Modo Demo:</strong> Datos confidenciales bloqueados.</p>
-        <div class="close-btn" onclick="document.getElementById('demoToast').style.display='none'"><i class="fa-solid fa-xmark"></i></div>
+        <p><strong>Ejemplo comercial PARDE:</strong> Así presentamos tu terreno a compradores.</p>
+        <div class="close-btn" onclick="document.getElementById('demoToast').style.display='none'" aria-label="Cerrar aviso"><i class="fa-solid fa-xmark"></i></div>
     </div>
 
 
     <!-- Dossier Header -->
     <header class="header dossier-header">
         <div class="container header-container">
-            <div class="logo">
-                <h1>PARDE</h1>
-                <span style="color:white;">Visión<br>Arquitectónica</span>
-            </div>
+            <a href="../../index.html" class="logo" style="display:flex; align-items:center; gap:12px;">
+                <img src="../../img/logo_horizontal_white.png" alt="PARDE Arquitectos" style="height:36px; width:auto;">
+            </a>
             <div class="header-actions">
-                <a href="../../index.html" class="btn btn-secondary" style="background:transparent; border:1px solid rgba(255,255,255,0.3);">Volver</a>
-                <a href="#contacto" class="btn btn-primary">Solicitar Antecedentes</a>
+                <a href="../../index.html" class="btn btn-secondary" style="background:transparent; border:1px solid rgba(255,255,255,0.3);">Volver al sitio</a>
+                <a href="#contacto" class="btn btn-primary">Quiero uno para mi terreno</a>
             </div>
         </div>
     </header>
@@ -252,13 +254,12 @@
             <img src="img/analisis_3d/Vista_2/2.2.2.png" alt="Visión Arquitectónica Peñablanca">
         </div>
         <div class="container">
-            <div class="hero-glass-panel" style="background: rgba(20, 25, 20, 0.65); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 40px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.15); max-width: 850px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); border-left: 4px solid #8A9A77;">
-<div class="property-location" style="font-size: 1rem; color: #E2DDD5;"><i class="fa-solid fa-location-dot"></i> Calle Los Coigües 150, Peñablanca, Villa Alemana, Región de Valparaíso, Chile</div>
-            <h1 class="property-title">El futuro de Los Coigües</h1>
-            <p style="color: #e0e0e0;  font-size: 1.2rem; line-height: 1.6; margin-bottom: 0;">Presentamos más que un terreno: un modelo de negocio inmobiliario validado. Este dossier contiene el estudio de cabida y viabilidad arquitectónica para un desarrollo armónico de 326 unidades, ofreciendo al inversionista total certeza técnica y normativa.</p>
-            
+            <div class="hero-glass-panel" style="background: rgba(20, 25, 20, 0.72); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 40px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.15); max-width: 850px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); border-left: 4px solid #8A9A77;">
+                <div class="property-location" style="font-size: 0.95rem; color: #E2DDD5;"><i class="fa-solid fa-location-dot"></i> Sector Peñablanca, Villa Alemana · Región de Valparaíso, Chile</div>
+                <h1 class="property-title">El futuro de Los Coigües</h1>
+                <p style="color: #e0e0e0; font-size: 1.15rem; line-height: 1.6; margin-bottom: 0;">Presentamos más que un terreno: un modelo de negocio inmobiliario validado. Este dossier de ejemplo muestra cómo transformamos la normativa municipal en una cabida arquitectónica clara de 326 unidades para inversionistas y corredores.</p>
+            </div>
         </div>
-</div>
     </section>
 
     <!-- Key Metrics -->
@@ -297,7 +298,7 @@
                     "Peñablanca exige una arquitectura que respete su entorno natural pero que ofrezca densidad inteligente. El masterplan adjunto proyecta una envolvente que escalona los volúmenes en la topografía, garantizando vistas, asoleamiento y un alto estándar habitacional para 326 familias."
                 </div>
                 <p style="color: var(--text-light); margin-bottom: 20px;">
-                    En PARDE Arquitectos no solo calculamos metros cuadrados; visualizamos el potencial de vida. Este terreno en <strong>Calle Los Coigües 150</strong> ofrece la topografía y conectividad perfectas para un desarrollo residencial de impacto.
+                    En PARDE Arquitectos no solo calculamos metros cuadrados; visualizamos el potencial de vida. Este terreno en el <strong>sector Los Almendros de Peñablanca</strong> ofrece la topografía y conectividad perfectas para un desarrollo residencial de impacto.
                 </p>
                 <p style="color: var(--text-light); margin-bottom: 30px;">
                     Nuestra auditoría técnica confirma la viabilidad normativa, liberando a los inversionistas del riesgo inicial. <strong>La invitación es simple: adquiera este activo estratégico y confíenos el desarrollo integral de la arquitectura e ingeniería.</strong>
@@ -360,7 +361,7 @@
                 <div class="topo-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start;">
                     <div style="border: 1px solid #eee; border-radius: 8px; padding: 15px; background: #fdfdfd;">
                         <h5 style="margin: 0 0 10px 0; font-size: 0.9rem; color: var(--dark); text-align: center;">Planta Topográfica y Ejes</h5>
-                        <img src="img/analisis_3d/Vista_1/1.3.png" alt="Planta Topográfica" style="width: 100%; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);" margin-bottom: 15px;">
+                        <img src="img/analisis_3d/Vista_1/1.3.png" alt="Planta Topográfica" style="width: 100%; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); margin-bottom: 15px;">
                         <div style="background: #f5f7f4; padding: 12px; border-radius: 6px; border-left: 3px solid var(--primary-color);">
                             <h6 style="margin: 0 0 8px 0; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-color);">Datos Técnicos</h6>
                             <ul style="margin: 0; padding-left: 18px; font-size: 0.85rem; color: #444; line-height: 1.5;">
@@ -463,6 +464,9 @@
                         <div class="mini-card"><strong><i class="fa-solid fa-mountain"></i> Topografía (Loma de 15m)</strong>Loma central para edificios pesados. Los 15m de caída permiten hacer graderías naturales y pabellones escalonados.</div>
                         <div class="mini-card"><strong><i class="fa-solid fa-trowel-bricks"></i> Cimentación</strong>Requiere movimiento de tierras para canchas. Uso de gaviones y muros pantalla para cortes grandes.</div>
                     </div>
+                    <span class="landmark-chip" style="background:#f3e5f5; color:#7b1fa2;"><i class="fa-solid fa-graduation-cap"></i> Polo Educativo: Cerca de Colegio Altomonte y Robles</span>
+                </div>
+            </div>
 
             <!-- Burbuja 5: Subdivisión Predial -->
             <div class="accordion-item">
@@ -474,10 +478,6 @@
                         <div class="mini-card"><strong><i class="fa-solid fa-mountain"></i> Topografía</strong>El diseño del loteo debe usar la "cresta" o loma central de 15m como el eje vial principal pavimentado, dejando que los lotes resultantes absorban la pendiente hacia los linderos perimetrales. Esto minimiza el movimiento de tierras y los altísimos costos de urbanización.</div>
                         <div class="mini-card"><strong><i class="fa-solid fa-money-bill-trend-up"></i> Modelo Financiero</strong>Subdividir requiere una inversión de capital inicial (CAPEX) para la urbanización (calles, agua, luz), pero el precio de venta (UF/m²) de un lote urbanizado de 1.000 m² es significativamente mayor que vender el paño bruto completo de 2 hectáreas, maximizando el margen y la TIR a mediano plazo.</div>
                     </div>
-                </div>
-            </div>
-
-                    <span class="landmark-chip" style="background:#f3e5f5; color:#7b1fa2;"><i class="fa-solid fa-graduation-cap"></i> Polo Educativo: Cerca de Colegio Altomonte y Robles</span>
                 </div>
             </div>
         </div>
@@ -636,7 +636,7 @@
                     </div>
                     <h3 style="font-family: var(--font-sans); font-size: 1.1rem; margin: 0; color: var(--text-color);">Lo Realista (Financiero)</h3>
                 </div>
-                <p style="font-size: 0.95rem; color: var(--text-light); line-height: 1.6;">El negocio cierra. A un precio de venta de <strong> MM + IVA</strong>, el suelo pesa solo un <strong>6% del costo total</strong> de un proyecto de 326 unidades. Esto garantiza que cualquier banco financiará la obra sin restricciones técnicas.</p>
+                <p style="font-size: 0.95rem; color: var(--text-light); line-height: 1.6;">El negocio cierra. A un precio de venta de <strong>$800 MM + IVA</strong>, el suelo pesa solo un <strong>6% del costo total</strong> de un proyecto de 326 unidades. Esto garantiza que cualquier banco financiará la obra sin restricciones técnicas.</p>
             </div>
 
             <!-- Lo Permitido pero NO Realista -->
@@ -669,14 +669,14 @@
         <div class="text-center" style="margin-bottom: 40px;">
             <span class="section-subtitle" style="justify-content: center;">CONECTIVIDAD</span>
             <h2 class="section-title">Ubicación Estratégica</h2>
-            <p style="color: var(--text-light); max-width: 600px; margin: 0 auto;">Calle Los Coigües 150 (Parcela 102), Los Almendros, Peñablanca, Villa Alemana.</p>
+            <p style="color: var(--text-light); max-width: 600px; margin: 0 auto;">Sector Los Almendros, Peñablanca, Villa Alemana (Región de Valparaíso).</p>
         </div>
         <div class="demo-wrapper" style="margin-top: 20px;">
             <div class="demo-overlay" style="padding: 20px;">
                 <i class="fa-solid fa-lock" style="font-size: 2.5rem; color: #8A9A77; margin-bottom: 15px;"></i>
-                <h3 style="font-size: 1.5rem;">Mapa de Ubicación Bloqueado</h3>
-                <p style="font-size: 0.95rem;">La ubicación satelital exacta está protegida. En tu dossier, aquí aparecerá un mapa interactivo de tu terreno.</p>
-                <a href="../../index.html#contacto" class="btn-lock" style="padding: 8px 15px; font-size: 0.9rem;">Ver Planes PARDE</a>
+                <h3 style="font-size: 1.5rem;">Mapa Interactivo en Modo Ejemplo</h3>
+                <p style="font-size: 0.95rem;">En el dossier comercial de tu terreno, aquí se despliega el polígono satelital exacto y los hitos de conectividad para compradores.</p>
+                <a href="../../index.html#planes" class="btn-lock" style="padding: 8px 15px; font-size: 0.9rem;">Ver Planes PARDE</a>
             </div>
             <div class="demo-blur">
         <div style="width: 100%; height: 450px; border-radius: var(--border-radius); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 4px solid white;">
@@ -685,7 +685,7 @@
                 height="100%" 
                 frameborder="0" 
                 style="border:0;" 
-                src="https://maps.google.com/maps?q=-33.059319,-71.351392&t=k&z=17&ie=UTF8&iwloc=&output=embed" 
+                src="https://maps.google.com/maps?q=-33.059319,-71.351392&t=k&z=15&ie=UTF8&iwloc=&output=embed" 
                 allowfullscreen>
             </iframe>
         </div>
@@ -693,24 +693,17 @@
     </section>
 
     <!-- Call to Action -->
-    <section id="contacto" class="dossier-section container scroll-animate fade-in" style="border-bottom: none; text-align: center; padding-bottom: 100px;">
+    <section id="contacto" class="dossier-section container scroll-animate fade-in" style="border-bottom: none; text-align: center; padding-bottom: 110px;">
         <span class="section-subtitle" style="justify-content: center; margin-bottom: 20px;">EL SIGUIENTE PASO</span>
-        <h2 class="section-title" style="font-size: 3rem;">Hagamos realidad este proyecto</h2>
+        <h2 class="section-title" style="font-size: 2.8rem;">¿Quieres un dossier así para tu terreno?</h2>
         <p style="color: var(--text-light); max-width: 650px; margin: 0 auto 40px auto; font-size: 1.1rem;">
-            La viabilidad está demostrada y la cabida de 326 departamentos asegura la rentabilidad. Invierta en el terreno Peñablanca y asóciese con PARDE Arquitectos para el desarrollo del Anteproyecto y Especialidades.
+            Convertimos el potencial normativo de tu terreno en una presentación interactiva 3D lista para inversionistas, o avanzamos directo al Diseño Arquitectónico y Permiso DOM.
         </p>
         
-        <div style="display: inline-flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
-            <a href="https://calendar.app.google/jpTbRo1u6oxTrh5z9" target="_blank" class="btn btn-primary btn-large"><i class="fa-solid fa-handshake"></i> Conversar sobre Inversión & Diseño</a>
-            <div style="position: relative; display: inline-block;">
-                <div id="pdfBubble" style="display:none; position: absolute; bottom: 120%; left: 50%; transform: translateX(-50%); background: #1a1a1a; color: white; padding: 15px 20px; border-radius: 8px; font-size: 0.95rem; width: 320px; z-index: 100; box-shadow: 0 10px 25px rgba(0,0,0,0.3); border-bottom: 3px solid #8A9A77;">
-                    <strong style="color: #8A9A77;"><i class="fa-solid fa-lock"></i> Documento Restringido</strong><br>
-                    <span style="display: block; margin-top: 5px; color: #ccc;">El PDF completo es confidencial. Para obtener uno, contrata el Programa PPP.</span>
-                    <a href="../../index.html#planes" style="color: white; font-weight: bold; text-decoration: underline; display: block; margin-top: 10px;">Ver Planes y Precios</a>
-                    <div style="position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 8px solid #8A9A77;"></div>
-                </div>
-                <a href="javascript:void(0);" onclick="document.getElementById('pdfBubble').style.display='block'; setTimeout(function(){ document.getElementById('pdfBubble').style.display='none'; }, 5000);" class="btn btn-secondary btn-large"><i class="fa-solid fa-download"></i> Descargar Memoria Técnica PDF</a>
-            </div>
+        <div style="display: inline-flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+            <a href="https://calendar.app.google/jpTbRo1u6oxTrh5z9" target="_blank" rel="noopener" class="btn btn-primary btn-large"><i class="fa-regular fa-calendar-check"></i> Agendar 15 min gratis</a>
+            <a href="../../recursos/Guia_Viabilidad_Costos_2026_PARDE.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-large"><i class="fa-solid fa-file-pdf"></i> Descargar Guía de Viabilidad (PDF)</a>
+            <a href="../../index.html#planes" class="btn btn-secondary btn-large" style="background:#1a1a1a;"><i class="fa-solid fa-layer-group"></i> Ver Planes desde 9 UF</a>
         </div>
     </section>
 
@@ -860,9 +853,11 @@
     <style>
         .fab-3d:hover i { color: white !important; }
         @media (max-width: 768px) {
-            .fab-3d { bottom: 20px; padding: 12px 20px; }
+            .fab-3d { bottom: 18px !important; left: 16px !important; padding: 12px 16px !important; }
             .fab-text { display: none; }
-            .fab-3d i { font-size: 1.5rem; }
+            .fab-3d i { font-size: 1.35rem; }
+            .fab-contact { bottom: 18px !important; right: 16px !important; padding: 12px 18px !important; font-size: 0.88rem !important; }
+            .demo-toast { display: none; }
         }
     
         @media (max-width: 1200px) {

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.estudioroer.com/sitemap.xml
+Sitemap: https://www.pardearquitectos.com/sitemap.xml

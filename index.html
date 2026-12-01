@@ -1,648 +1,797 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <title>PARDE Arquitectos | Estudio de Cabida 3D y Certeza Normativa</title>
-    <meta name="description" content="PARDE Arquitectos: Especialistas en estudios de cabida 3D, auditorías normativas DOM y mitigación de riesgos para compra y venta de terrenos en Chile.">
-    <meta name="keywords" content="estudio de cabida, cabida 3D, certeza normativa, auditoría DOM, arquitectura chile, venta terrenos, viabilidad comercial, arquitectos santiago, plan regulador, CIP">
-    <meta name="author" content="PARDE Arquitectos">
-    
-    <!-- Open Graph for Social Sharing -->
-    <meta property="og:title" content="PARDE Arquitectos | Estudio de Cabida 3D y Certeza Normativa">
-    <meta property="og:description" content="Desbloqueamos ventas de terrenos con auditorías técnicas y cabidas 3D paramétricas para inversionistas y corredores en Chile.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.pardearquitectos.com">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
-    
-    <link rel="stylesheet" href="parde_estilos.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PARDE Arquitectos | Estudios de Cabida 3D y Diseño Arquitectónico en Chile</title>
+  <meta name="description" content="Estudios de cabida 3D, revisión de CIP y diseño arquitectónico en Santiago (RM) y Región de Valparaíso. Descubre cuánto puedes construir en tu terreno y diseña tu proyecto con certeza normativa. Diagnóstico desde 9 UF.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.pardearquitectos.com/">
+  <link rel="icon" type="image/png" href="img/logo_isotype.png">
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PARDE Arquitectos | Estudios de Cabida 3D y Diseño Arquitectónico en Chile">
+  <meta property="og:description" content="Evaluamos el potencial real de tu terreno y diseñamos proyectos arquitectónicos rentables y aprobables en RM y V Región. Diagnóstico Express desde 9 UF.">
+  <meta property="og:url" content="https://www.pardearquitectos.com/">
+  <meta property="og:image" content="https://www.pardearquitectos.com/img/proyectos/render-condominio-1.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/parde.css">
+
+  <!-- Datos estructurados para Google (Negocio Local + Preguntas Frecuentes) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ArchitecturalFirm",
+        "name": "PARDE Arquitectos",
+        "url": "https://www.pardearquitectos.com/",
+        "logo": "https://www.pardearquitectos.com/img/logo_horizontal.png",
+        "image": "https://www.pardearquitectos.com/img/proyectos/render-condominio-1.jpg",
+        "email": "contacto@pardearquitectos.com",
+        "telephone": "+56950196861",
+        "description": "Oficina de arquitectos USACH en Chile especializada en estudios de cabida 3D, auditoría normativa de terrenos (CIP, PRC, OGUC) y diseño arquitectónico residencial, comercial e inmobiliario.",
+        "areaServed": [
+          { "@type": "AdministrativeArea", "name": "Región Metropolitana de Santiago" },
+          { "@type": "AdministrativeArea", "name": "Región de Valparaíso" },
+          { "@type": "Country", "name": "Chile" }
+        ],
+        "founder": [
+          { "@type": "Person", "name": "Sebastián M. Vera Muñoz", "jobTitle": "Arquitecto USACH - Director Técnico y Normativo" },
+          { "@type": "Person", "name": "Adolfo Henríquez Carvajal", "jobTitle": "Arquitecto USACH - Especialista BIM y Diseño 3D" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuesta un estudio de cabida en Chile?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En PARDE Arquitectos contamos con un Diagnóstico Express de Terreno desde 9 UF + IVA para validar normativa y metros edificables, un Estudio de Cabida 3D completo desde 20 UF + IVA y Dossier Comercial Interactivo con visor 3D desde 45 UF + IVA para paños inmobiliarios y corredores."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué documentos necesito para evaluar un terreno?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Idealmente el Rol de Avalúo o dirección exacta y, si ya lo tienes, el Certificado de Informaciones Previas (CIP). Si aún no tienes el CIP, te orientamos sobre cómo solicitarlo en la municipalidad o revisamos primero el Plan Regulador Comunal vigente."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿También hacen el diseño arquitectónico completo de casas o edificios?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Desarrollamos diseño arquitectónico completo en BIM (Revit/ArchiCAD), desde el anteproyecto y modelado 3D hasta planos de arquitectura, coordinación de especialidades y tramitación del Permiso de Edificación en la DOM."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué regiones de Chile trabajan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Operamos principalmente en terreno en la Región Metropolitana y la Región de Valparaíso (Santiago, Viña del Mar, Concón, Villa Alemana, Quilpué y alrededores), y realizamos estudios de cabida y diseño a distancia para todo Chile."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
-    <!-- Header -->
-    <header class="header">
-        <div class="container header-container">
-            <div class="logo">
-                <h1>PARDE</h1>
-                <span>arquitectos</span>
-            </div>
-            <nav class="nav-menu">
-                <ul>
-                    <li><a href="#beneficios">El Problema</a></li>
-                    <li><a href="#ejemplo-3d">Programa PPP</a></li>
-                    <li><a href="#fases">Fases</a></li>
-                    <li><a href="#planes">Planes</a></li>
-                    <li><a href="#nosotros">Nosotros</a></li>
-                </ul>
-            </nav>
-            <div class="header-actions">
-                <a href="#contacto" class="btn btn-primary">Evaluar terreno</a>
-                <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
-            </div>
-        </div>
-    </header>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="PARDE Arquitectos Inicio">
+        <img src="img/logo_horizontal.png" alt="PARDE Arquitectos" class="brand-logo-img">
+      </a>
 
-    <!-- Hero Section -->
-    <section class="hero scroll-animate fade-up">
-        <div class="hero-background parallax-bg">
-            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Edificio corporativo abstracto">
-            <div class="hero-overlay"></div>
-        </div>
-        <div class="container hero-content">
-            <h2 class="hero-title">Certeza Normativa & <br> <span class="italic-serif">Cabida 3D Paramétrica</span></h2>
-            <p class="hero-subtitle">Convertimos terrenos complejos en activos de alta rentabilidad. Mediante auditorías normativas y modelado paramétrico 3D, revelamos el verdadero potencial constructivo de su suelo.</p>
-            <a href="#planes" class="btn btn-primary btn-large">Conocer el Programa Piloto <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-    </section>
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="estudio-de-cabida.html">Estudios de Cabida</a>
+        <a href="diseno-arquitectonico.html">Diseño Arquitectónico</a>
+        <a href="#caso-penablanca">Caso Real 3D</a>
+        <a href="#planes">Planes</a>
+        <a href="guias.html">Guías</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
 
-    <!-- Stats Bar -->
-    <div class="container">
-        <div class="stats-bar scroll-animate slide-in-bottom">
-            <div class="stat-item">
-                <div class="icon-box"><i class="fa-regular fa-clock"></i></div>
-                <p><strong>5 a 7 días</strong><br>hábiles de entrega</p>
-            </div>
-            <div class="stat-item">
-                <div class="icon-box"><i class="fa-solid fa-chart-line"></i></div>
-                <p><strong>+60% Cierre</strong><br>acelera ventas de terrenos</p>
-            </div>
-            <div class="stat-item">
-                <div class="icon-box"><i class="fa-solid fa-shield-halved"></i></div>
-                <p><strong>Certeza Total</strong><br>Auditoría Art. 5.6 OGUC</p>
-            </div>
-            <div class="stat-item">
-                <div class="icon-box"><i class="fa-solid fa-file-contract"></i></div>
-                <p><strong>Dossier HD</strong><br>Listo para inversionistas</p>
-            </div>
-        </div>
+      <div class="header-cta">
+        <a href="#evaluador" class="btn btn-primary btn-sm">Evaluar mi caso</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <!-- Features Section -->
-    <section id="beneficios" class="features container">
-        <div class="features-left scroll-animate slide-in-left">
-            <span class="section-subtitle">EL PROBLEMA DEL SUELO</span>
-            <h2 class="section-title">Eliminamos la incertidumbre técnica y normativa</h2>
-            <p>Los compradores desconfían de los m² edificables reales y los tasadores castigan el valor comercial ante vacíos de información. Nuestro Programa de Proyectos Piloto (PPP) valida la viabilidad de su activo prioritario.</p>
-            <a href="#contacto" class="btn btn-secondary mt-3">Solicitar Auditoría <i class="fa-solid fa-arrow-right"></i></a>
-            
-            <div class="eco-badge mt-4">
-                <i class="fa-solid fa-file-contract"></i>
-                <div>
-                    <strong>Dossier Bancable</strong>
-                    <p>Respaldo para tasaciones y financiamiento</p>
-                </div>
-            </div>
-        </div>
-        <div class="features-right">
-            <div class="feature-card scroll-animate fade-up delay-1">
-                <div class="icon-box"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-                <div>
-                    <h3>Auditoría Normativa</h3>
-                    <p>Revisión de CIP, PRC, usos permitidos, y cálculo de exenciones (Art. 5.6 OGUC).</p>
-                </div>
-            </div>
-            <div class="feature-card scroll-animate fade-up delay-2">
-                <div class="icon-box"><i class="fa-solid fa-cube"></i></div>
-                <div>
-                    <h3>Modelado Volumétrico 3D</h3>
-                    <p>Cabida espacial en SketchUp con topografía y volumen edificable real.</p>
-                </div>
-            </div>
-            <div class="feature-card scroll-animate fade-up delay-3">
-                <div class="icon-box"><i class="fa-solid fa-expand"></i></div>
-                <div>
-                    <h3>Optimización de m²</h3>
-                    <p>Detección de incentivos que elevan hasta un 20% los m² vendibles reales.</p>
-                </div>
-            </div>
-            <div class="feature-card scroll-animate fade-up delay-4">
-                <div class="icon-box"><i class="fa-solid fa-image"></i></div>
-                <div>
-                    <h3>Impacto Visual HD</h3>
-                    <p>Renders fotorrealistas institucionales en lugar de vender un terreno baldío.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menú móvil">
+    <a href="estudio-de-cabida.html" class="mobile-nav-link">Estudios de Cabida <i class="fa-solid fa-chevron-right"></i></a>
+    <a href="diseno-arquitectonico.html" class="mobile-nav-link">Diseño Arquitectónico <i class="fa-solid fa-chevron-right"></i></a>
+    <a href="#caso-penablanca" class="mobile-nav-link">Caso Real 3D (Peñablanca) <i class="fa-solid fa-chevron-right"></i></a>
+    <a href="#planes" class="mobile-nav-link">Planes y Precios <i class="fa-solid fa-chevron-right"></i></a>
+    <a href="guias.html" class="mobile-nav-link">Guías y Descargas Gratis <i class="fa-solid fa-chevron-right"></i></a>
+    <a href="#nosotros" class="mobile-nav-link">Equipo PARDE <i class="fa-solid fa-chevron-right"></i></a>
+    <a href="#contacto" class="mobile-nav-link">Contacto <i class="fa-solid fa-chevron-right"></i></a>
+    <div class="mobile-drawer-actions">
+      <a href="#evaluador" class="btn btn-primary btn-block">Evaluar mi terreno o proyecto</a>
+      <a href="https://calendar.app.google/jpTbRo1u6oxTrh5z9" target="_blank" rel="noopener" class="btn btn-dark btn-block"><i class="fa-regular fa-calendar-check"></i> Agendar 15 min gratis</a>
+      <a href="https://wa.me/56950196861?text=Hola%20PARDE%20Arquitectos%2C%20quisiera%20consultar%20por%20un%20estudio%20de%20cabida%20o%20dise%C3%B1o%20arquitect%C3%B3nico." target="_blank" rel="noopener" class="btn btn-whatsapp btn-block"><i class="fa-brands fa-whatsapp"></i> Escribir por WhatsApp</a>
+    </div>
+  </nav>
 
-    <!-- Caso de Éxito / Ejemplo 3D -->
-    <section id="ejemplo-3d" class="example-3d container scroll-animate fade-up" style="padding: 40px 20px 80px 20px;">
-                <div class="section-header text-center" style="margin-bottom: 40px; display: flex; flex-direction: column; align-items: center;">
-            <span class="section-subtitle" style="justify-content: center;">QUÉ ES EL PPP</span>
-            <h2 class="section-title">Programa de Proyectos Piloto (PPP)</h2>
-            <p style="color: var(--text-light); max-width: 800px; margin: 0 auto 20px auto; text-align: center; font-size: 1.1rem; line-height: 1.6;">
-                El <strong>Programa de Proyectos Piloto (PPP)</strong> es nuestro servicio estratégico diseñado específicamente para corredores de propiedades e inversionistas que necesitan justificar o defender el precio de un terreno. 
-                <br><br>En lugar de entregar aburridos informes técnicos, entregamos un <strong>"Empaquetamiento Comercial"</strong>: traducimos el Certificado de Informaciones Previas (CIP), las rasantes y la topografía en un modelo visual y normativo que demuestra matemáticamente qué se puede construir. Esto elimina la incertidumbre del comprador y acelera radicalmente el cierre de la venta.
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="img/proyectos/render-condominio-1.jpg" alt="Proyecto arquitectónico escalonado con terrazas verdes - PARDE Arquitectos">
+      <div class="hero-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-compass-drafting"></i> Arquitectos USACH · Región Metropolitana, V Región y todo Chile
+        </div>
+        <h1>Estudios de Cabida 3D y <span class="italic-accent">Diseño Arquitectónico</span> con certeza real</h1>
+        <p class="hero-subtitle">
+          Te mostramos exactamente qué y cuánto se puede construir en tu terreno según el Plan Regulador y diseñamos tu casa, edificio o proyecto comercial listo para aprobar y construir sin sorpresas.
+        </p>
+        <div class="hero-actions">
+          <a href="#evaluador" class="btn btn-primary btn-lg">
+            Evaluar mi terreno o proyecto <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="https://calendar.app.google/jpTbRo1u6oxTrh5z9" target="_blank" rel="noopener" class="btn btn-outline-light btn-lg">
+            <i class="fa-regular fa-calendar-check"></i> Agendar 15 min gratis
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="fa-solid fa-check-circle"></i> Diagnóstico inicial desde 9 UF + IVA</span>
+          <span><i class="fa-solid fa-check-circle"></i> Entrega rápida en 3 a 7 días hábiles</span>
+          <span><i class="fa-solid fa-check-circle"></i> Revisión CIP, PRC y OGUC</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Trust Strip -->
+  <div class="container trust-strip-wrap">
+    <div class="trust-strip">
+      <div class="trust-item">
+        <div class="icon-circle"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <strong>3 a 7 días hábiles</strong>
+          <span>Entrega ágil para decidir a tiempo</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="icon-circle"><i class="fa-solid fa-scale-balanced"></i></div>
+        <div>
+          <strong>Normativa al detalle</strong>
+          <span>CIP, Plan Regulador y OGUC</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="icon-circle"><i class="fa-solid fa-cubes"></i></div>
+        <div>
+          <strong>Modelado 3D y BIM</strong>
+          <span>Volumetría real y arquitectura visual</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="icon-circle"><i class="fa-solid fa-tag"></i></div>
+        <div>
+          <strong>Desde 9 UF + IVA</strong>
+          <span>Sin letra chica ni costos ocultos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Two Clear Service Paths -->
+  <section id="servicios" class="section">
+    <div class="container">
+      <span class="eyebrow">Dos servicios complementarios</span>
+      <h2 class="section-title">¿En qué etapa está tu terreno o proyecto?</h2>
+      <p class="section-lead">
+        Elige el camino que necesitas hoy. Muchos clientes parten validando su terreno con un Estudio de Cabida y luego siguen con nosotros al Diseño Arquitectónico.
+      </p>
+
+      <div class="paths-grid">
+        <!-- Path 1: Estudio de Cabida -->
+        <article class="path-card">
+          <div class="path-media">
+            <img src="img/proyectos/terreno-aereo-penablanca.jpg" alt="Vista aérea de terreno para Estudio de Cabida en Chile">
+            <span class="path-tag">Para dueños, corredores e inversionistas</span>
+          </div>
+          <div class="path-body">
+            <h3>Estudios de Cabida y Normativa</h3>
+            <p>
+              Antes de comprar, vender o invertir en un terreno, despejamos toda duda sobre metros edificables, alturas, rasantes, usos permitidos y rentabilidad real.
             </p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Revisión experta de CIP, Plan Regulador Comunal y OGUC.</li>
+              <li><i class="fa-solid fa-check"></i> Cálculo de m² construibles, ocupación de suelo y exenciones.</li>
+              <li><i class="fa-solid fa-check"></i> Modelo volumétrico 3D y dossier comercial para defender el precio.</li>
+              <li><i class="fa-solid fa-check"></i> Identificación temprana de afectaciones viales y riesgos DOM.</li>
+            </ul>
+            <div class="path-footer">
+              <div class="path-price-hint">Desde <strong>9 UF + IVA</strong></div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a href="estudio-de-cabida.html" class="btn btn-outline btn-sm">Ver detalle</a>
+                <a href="#planes" class="btn btn-primary btn-sm">Ver planes</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Path 2: Diseño Arquitectónico -->
+        <article class="path-card">
+          <div class="path-media">
+            <img src="img/proyectos/render-condominio-3.jpg" alt="Diseño arquitectónico residencial y condominios en Chile - PARDE Arquitectos">
+            <span class="path-tag">Casas, edificios, locales y anteproyectos</span>
+          </div>
+          <div class="path-body">
+            <h3>Diseño Arquitectónico Integral</h3>
+            <p>
+              Transformamos tu idea y tu terreno en un proyecto bien resuelto, eficiente en costos de construcción y preparado para aprobar en la Dirección de Obras Municipales.
+            </p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check"></i> Casas a medida, segundas viviendas y ampliaciones mayores.</li>
+              <li><i class="fa-solid fa-check"></i> Anteproyectos y desarrollo de condominios, edificios y locales.</li>
+              <li><i class="fa-solid fa-check"></i> Modelado BIM (ArchiCAD/Revit) e imágenes 3D realistas.</li>
+              <li><i class="fa-solid fa-check"></i> Planimetría completa, coordinación de especialidades y carpeta DOM.</li>
+            </ul>
+            <div class="path-footer">
+              <div class="path-price-hint">Evaluación inicial <strong>sin costo</strong></div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a href="diseno-arquitectonico.html" class="btn btn-outline btn-sm">Ver detalle</a>
+                <a href="#evaluador" class="btn btn-primary btn-sm">Cotizar proyecto</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 30-Second Evaluator -->
+  <section id="evaluador" class="section section-surface">
+    <div class="container">
+      <div class="evaluator-shell">
+        <div class="evaluator-aside">
+          <div>
+            <span class="eyebrow eyebrow-light">Evaluador rápido · 30 segundos</span>
+            <h2>Descubre qué plan te conviene antes de gastar de más</h2>
+            <p>
+              Responde 4 preguntas simples y te indicaremos al instante qué estudio o etapa de diseño calza con tu terreno, junto con un resumen listo para revisar juntos por WhatsApp o videollamada.
+            </p>
+          </div>
+          <ul class="evaluator-perks">
+            <li><i class="fa-solid fa-bolt"></i> Sin formularios largos ni letra chica</li>
+            <li><i class="fa-solid fa-user-check"></i> Revisado directo por los arquitectos socios</li>
+            <li><i class="fa-solid fa-calendar-check"></i> Opción de agendar 15 minutos gratis al final</li>
+          </ul>
         </div>
 
-        <div class="section-header text-center" style="margin-bottom: 50px; display: flex; flex-direction: column; align-items: center; border-top: 1px solid var(--border-color); padding-top: 50px;">
-            <span class="section-subtitle" style="justify-content: center;">NUESTRO TRABAJO EN ACCIÓN</span>
-            <h2 class="section-title">Ejemplo del Programa: Terreno Peñablanca</h2>
-            <p style="color: var(--text-light); max-width: 700px; margin: 0 auto; text-align: center;">Vea cómo transformamos normativas complejas en una volumetría clara y fácil de entender para compradores e inversionistas mediante nuestro modelado paso a paso.</p>
+        <div class="evaluator-form-area" id="pardeEvaluator">
+          <!-- Renderizado por js/parde.js -->
         </div>
-        <div class="gallery-carousel">
-            <div class="carousel-track" id="track">
-                <!-- Slides injected by JS -->
-                </div>
-                <button class="carousel-btn prev" id="btnPrev"><i class="fa-solid fa-chevron-left"></i></button>
-            <button class="carousel-btn next" id="btnNext"><i class="fa-solid fa-chevron-right"></i></button>
-            
-            <div class="carousel-indicators" id="indicators">
-                <!-- Dots generated by JS -->
-            </div>
-        </div>
-        <div class="text-center scroll-animate fade-up" style="margin-top: 50px;">
-            <a href="ejemplo_demo/3_Dossier_Web_Interactivo/dossier-penablanca.html" class="btn btn-primary btn-large" target="_blank"><i class="fa-solid fa-folder-open"></i> Ver Página Web Interactiva del Dossier Comercial (Ejemplo Peñablanca)</a>
-        </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Process Section -->
-    <section id="fases" class="process container scroll-animate fade-in">
-        <div class="process-left">
-            <span class="section-subtitle">PROGRAMA PILOTO (PPP)</span>
-            <h2 class="section-title">Flujo ágil para toma <br>de decisiones</h2>
-        </div>
-        <div class="process-steps">
-            <div class="step scroll-animate slide-in-bottom delay-1">
-                <div class="step-icon"><i class="fa-solid fa-file-invoice"></i></div>
-                <span class="step-num">Fase 01</span>
-                <h3>Entrada</h3>
-                <p>Recepción de Rol, CIP y análisis de vocación de suelo.</p>
-            </div>
-            <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
-            <div class="step scroll-animate slide-in-bottom delay-2">
-                <div class="step-icon"><i class="fa-solid fa-book-open"></i></div>
-                <span class="step-num">Fase 02</span>
-                <h3>Auditoría DOM</h3>
-                <p>Estudio de PRC, rasantes y constructibilidad.</p>
-            </div>
-            <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
-            <div class="step scroll-animate slide-in-bottom delay-3">
-                <div class="step-icon"><i class="fa-solid fa-cubes"></i></div>
-                <span class="step-num">Fase 03</span>
-                <h3>Modelado 3D</h3>
-                <p>Modelado espacial paramétrico y volumetría.</p>
-            </div>
-            <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
-            <div class="step scroll-animate slide-in-bottom delay-4">
-                <div class="step-icon"><i class="fa-solid fa-folder-open"></i></div>
-                <span class="step-num">Fase 04</span>
-                <h3>Dossier Venta</h3>
-                <p>Compilación HD para compradores y tasadores.</p>
-            </div>
-        </div>
-    </section>
+  <!-- Case Study: Repaired 13-Slide Peñablanca Showcase -->
+  <section id="caso-penablanca" class="section">
+    <div class="container">
+      <div class="text-center">
+        <span class="eyebrow" style="justify-content:center;">Caso real paso a paso</span>
+        <h2 class="section-title">Así se ve nuestro trabajo: Terreno Peñablanca</h2>
+        <p class="section-lead mx-auto">
+          Recorre las 13 láminas de nuestro estudio de cabida en Villa Alemana (V Región): cómo convertimos un cerro con 15 metros de desnivel y afectación vial en un masterplan validado de 326 unidades.
+        </p>
+      </div>
 
-    <!-- Projects (Planes) Section -->
-    <section id="planes" class="projects container scroll-animate fade-up">
-        <div class="section-header">
+      <div class="showcase-grid">
+        <div class="carousel-stage">
+          <div class="carousel-viewport">
+            <div class="carousel-counter" id="carouselCounter">1 / 13</div>
+            <div id="track">
+              <!-- Slides generados por js/parde.js -->
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" id="btnPrev" aria-label="Lámina anterior">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button type="button" class="carousel-btn" id="btnNext" aria-label="Lámina siguiente">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+          <div class="carousel-dots-bar" id="indicators" aria-label="Selector de láminas"></div>
+        </div>
+
+        <aside class="carousel-info-panel" id="infoPanel">
+          <!-- Panel sincronizado generado por js/parde.js -->
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section id="proceso" class="section section-surface">
+    <div class="container">
+      <span class="eyebrow">Cómo trabajamos</span>
+      <h2 class="section-title">Un flujo ordenado para decidir rápido y sin riesgos</h2>
+      <p class="section-lead mb-4">
+        Ya sea que necesites evaluar un terreno o diseñar una obra desde cero, trabajamos con entregables claros y fechas concretas.
+      </p>
+
+      <div class="grid-4">
+        <div class="step-card">
+          <span class="step-num">Paso 01</span>
+          <h3>Revisión inicial</h3>
+          <p>Revisamos ubicación, Rol o CIP y tu objetivo comercial o familiar en una reunión breve sin costo.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">Paso 02</span>
+          <h3>Auditoría normativa</h3>
+          <p>Cruzamos Plan Regulador Comunal, rasantes, distanciamientos, usos permitidos y exenciones OGUC.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">Paso 03</span>
+          <h3>Modelado 3D y diseño</h3>
+          <p>Construimos la volumetría real o el anteproyecto arquitectónico optimizando metros útiles y costos.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">Paso 04</span>
+          <h3>Entrega y avance</h3>
+          <p>Recibes tu Memoria PDF, visor/dossier comercial o carpeta lista para avanzar a permiso en la DOM.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans & Pricing (Clear, Accessible Entry Point, Zero Contradictions) -->
+  <section id="planes" class="section">
+    <div class="container">
+      <div class="text-center">
+        <span class="eyebrow" style="justify-content:center;">Planes claros y transparentes</span>
+        <h2 class="section-title">Elige el nivel de profundidad que necesitas</h2>
+        <p class="section-lead mx-auto">
+          Desde un diagnóstico rápido para validar un sitio antes de ofertar, hasta el paquete comercial completo o el diseño integral de tu obra.
+        </p>
+      </div>
+
+      <div class="plans-grid">
+        <!-- Plan 1: Diagnóstico Express -->
+        <div class="plan-card">
+          <span class="plan-kicker">Entrada rápida</span>
+          <h3>Diagnóstico Express</h3>
+          <p class="plan-target">Ideal para dueños o compradores que quieren validar rápido un terreno antes de decidir.</p>
+          <div class="plan-price-wrap">
+            <div class="plan-price">Desde 9 UF <small>+ IVA</small></div>
+            <div class="plan-delivery"><i class="fa-regular fa-clock"></i> 3 a 5 días hábiles</div>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Revisión de CIP y Plan Regulador vigente</li>
+            <li><i class="fa-solid fa-check"></i> Cálculo de m² edificables, altura y usos</li>
+            <li><i class="fa-solid fa-check"></i> Detección de restricciones o afectaciones viales</li>
+            <li><i class="fa-solid fa-check"></i> Resumen ejecutivo PDF + videollamada de 30 min</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline btn-block" data-select-plan="Diagnóstico Express (desde 9 UF + IVA)">Solicitar Diagnóstico</a>
+        </div>
+
+        <!-- Plan 2: Estudio de Cabida 3D -->
+        <div class="plan-card featured">
+          <div class="plan-badge">Más solicitado</div>
+          <span class="plan-kicker">Estudio completo</span>
+          <h3>Estudio de Cabida 3D</h3>
+          <p class="plan-target">Para propietarios e inversionistas que necesitan certeza técnica y volumetría 3D real.</p>
+          <div class="plan-price-wrap">
+            <div class="plan-price">Desde 20 UF <small>+ IVA</small></div>
+            <div class="plan-delivery"><i class="fa-regular fa-clock"></i> 5 a 7 días hábiles</div>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Todo lo del Diagnóstico Express</li>
+            <li><i class="fa-solid fa-check"></i> Modelado volumétrico 3D con rasantes y topografía</li>
+            <li><i class="fa-solid fa-check"></i> Cuadro normativo y superficie útil vendible</li>
+            <li><i class="fa-solid fa-check"></i> Memoria Técnica PDF lista para bancos o socios</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary btn-block" data-select-plan="Estudio de Cabida 3D (desde 20 UF + IVA)">Cotizar Cabida 3D</a>
+        </div>
+
+        <!-- Plan 3: Dossier Comercial Interactivo -->
+        <div class="plan-card">
+          <span class="plan-kicker">Venta de terrenos</span>
+          <h3>Dossier Comercial 3D</h3>
+          <p class="plan-target">Pensado para corredores e inmobiliarias que necesitan vender un paño y justificar su valor.</p>
+          <div class="plan-price-wrap">
+            <div class="plan-price">Desde 45 UF <small>+ IVA</small></div>
+            <div class="plan-delivery"><i class="fa-regular fa-clock"></i> 7 a 10 días hábiles</div>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Todo lo del Estudio de Cabida 3D</li>
+            <li><i class="fa-solid fa-check"></i> Página web interactiva del terreno (como Peñablanca)</li>
+            <li><i class="fa-solid fa-check"></i> Visor 3D orbital navegable desde cualquier equipo</li>
+            <li><i class="fa-solid fa-check"></i> Argumentario comercial y alternativas de negocio</li>
+          </ul>
+          <a href="#contacto" class="btn btn-outline btn-block" data-select-plan="Dossier Comercial 3D (desde 45 UF + IVA)">Solicitar Dossier</a>
+        </div>
+
+        <!-- Plan 4: Diseño Arquitectónico -->
+        <div class="plan-card">
+          <span class="plan-kicker">Proyecto completo</span>
+          <h3>Diseño Arquitectónico</h3>
+          <p class="plan-target">Para diseñar y aprobar casas a medida, edificios, locales o proyectos inmobiliarios.</p>
+          <div class="plan-price-wrap">
+            <div class="plan-price">Según m² <small>· a medida</small></div>
+            <div class="plan-delivery"><i class="fa-solid fa-gift"></i> Evaluación inicial gratis</div>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-check"></i> Anteproyecto arquitectónico y renders 3D</li>
+            <li><i class="fa-solid fa-check"></i> Planimetría ejecutiva en BIM (ArchiCAD / Revit)</li>
+            <li><i class="fa-solid fa-check"></i> Coordinación de especialidades y presupuesto base</li>
+            <li><i class="fa-solid fa-check"></i> Preparación de expediente para Permiso DOM</li>
+          </ul>
+          <a href="#contacto" class="btn btn-dark btn-block" data-select-plan="Diseño Arquitectónico Integral">Cotizar Diseño</a>
+        </div>
+      </div>
+
+      <div class="plan-addon-note">
+        <div>
+          <strong>¿Necesitas acompañamiento en negociación y cierre de terreno?</strong>
+          Sobre el Plan Dossier Comercial 3D puedes agregar nuestra <em>Asesoría de Cierre</em> (defensa normativa en vivo ante compradores o bancos y ajustes 3D rápidos) bajo modalidad de tarifa adicional + comisión de éxito a convenir según tamaño del activo.
+        </div>
+        <a href="#contacto" class="btn btn-outline btn-sm" data-select-plan="Dossier Comercial + Asesoría de Cierre">Consultar modalidad</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Free Practical Resources (PDF Lead Magnets) -->
+  <section id="recursos" class="section section-surface">
+    <div class="container">
+      <span class="eyebrow">Recursos gratuitos descargables</span>
+      <h2 class="section-title">Herramientas prácticas antes de comprar, vender o construir</h2>
+      <p class="section-lead">
+        Descarga directamente nuestras guías técnicas en PDF para revisar tu terreno con criterio profesional desde hoy.
+      </p>
+
+      <div class="resources-grid">
+        <div class="resource-card">
+          <div class="resource-icon"><i class="fa-solid fa-list-check"></i></div>
+          <div>
+            <h3>Checklist de Certeza Normativa para Terrenos</h3>
+            <p>Los puntos exactos que debes revisar en el CIP, el Plan Regulador y los títulos antes de firmar una promesa de compraventa.</p>
+            <a href="recursos/Checklist_Certeza_Normativa_Terrenos_PARDE.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-file-pdf"></i> Descargar Checklist PDF
+            </a>
+          </div>
+        </div>
+
+        <div class="resource-card">
+          <div class="resource-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+          <div>
+            <h3>Guía de Viabilidad y Costos 2026</h3>
+            <p>Referencia práctica para entender cómo incide la normativa y la cabida constructiva en el precio real de un terreno en Chile.</p>
+            <a href="recursos/Guia_Viabilidad_Costos_2026_PARDE.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <i class="fa-solid fa-file-pdf"></i> Descargar Guía PDF
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO Guides Hub Preview -->
+  <section id="guias" class="section">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; margin-bottom:32px;">
+        <div>
+          <span class="eyebrow">Guías claras en chileno</span>
+          <h2 class="section-title" style="margin-bottom:8px;">Aprende a evaluar tu terreno y tu proyecto</h2>
+          <p class="section-lead">Artículos directos que responden las dudas reales que vemos todos los días en Santiago y la V Región.</p>
+        </div>
+        <a href="guias.html" class="btn btn-outline">Ver todas las guías <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="grid-3">
+        <article class="guide-card">
+          <span class="guide-tag">Precios y alcances</span>
+          <h3>¿Cuánto cuesta un Estudio de Cabida en Chile y qué incluye?</h3>
+          <p>Rangos reales en UF según el tamaño del terreno, diferencias entre un estudio técnico y uno comercial, y cuándo vale la pena contratarlo.</p>
+          <a href="guia-precio-estudio-de-cabida-chile.html" class="guide-link">Leer guía completa <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-tag">Normativa urbana</span>
+          <h3>Cómo leer un CIP antes de comprar o vender un terreno</h3>
+          <p>Te explicamos en simple constructibilidad, ocupación de suelo, rasantes, densidad y afectación a utilidad pública para evitar malas compras.</p>
+          <a href="guia-como-leer-un-cip-chile.html" class="guide-link">Leer guía completa <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="guide-card">
+          <span class="guide-tag">Diseño arquitectónico</span>
+          <h3>Etapas para diseñar y construir un proyecto de arquitectura en Chile</h3>
+          <p>Desde el anteproyecto hasta el Permiso de Edificación en la DOM: tiempos realistas, especialidades necesarias y los 5 errores más caros.</p>
+          <a href="guia-diseno-arquitectonico-chile.html" class="guide-link">Leer guía completa <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team / Nosotros -->
+  <section id="nosotros" class="section section-surface">
+    <div class="container">
+      <div class="text-center">
+        <span class="eyebrow" style="justify-content:center;">Quiénes somos</span>
+        <h2 class="section-title">Rigor técnico con foco en tu inversión</h2>
+        <p class="section-lead mx-auto">
+          Somos una oficina de arquitectos titulados de la Universidad de Santiago de Chile (USACH). Unimos dominio normativo municipal con diseño arquitectónico y modelado BIM 3D para que cada decisión en tu terreno tenga respaldo real.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-monogram" aria-hidden="true">SV</div>
+          <div>
+            <h3>Sebastián M. Vera Muñoz</h3>
+            <p class="team-role">Arquitecto USACH · Director Técnico y Normativo</p>
+            <p class="team-bio">
+              Especialista en gestión ante Direcciones de Obras Municipales (DOM), auditoría de Planes Reguladores, saneamiento normativo (Ley 20.234, DFL 2) y cálculo de exenciones OGUC en RM y V Región.
+            </p>
+            <div class="team-badges">
+              <span>Gestión DOM</span>
+              <span>Normativa OGUC / PRC</span>
+              <span>RM y V Región</span>
+            </div>
+            <a href="https://wa.me/56950196861?text=Hola%20Sebasti%C3%A1n%2C%20te%20escribo%20desde%20pardearquitectos.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <i class="fa-brands fa-whatsapp"></i> +56 9 5019 6861
+            </a>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-monogram" aria-hidden="true">AH</div>
+          <div>
+            <h3>Adolfo Henríquez Carvajal</h3>
+            <p class="team-role">Arquitecto USACH · Diseño Arquitectónico y BIM 3D</p>
+            <p class="team-bio">
+              Especialista en diseño arquitectónico residencial e inmobiliario, modelado paramétrico y BIM (ArchiCAD / Revit), cabidas volumétricas y visualización fotorrealista orientada a proyectos y venta de activos.
+            </p>
+            <div class="team-badges">
+              <span>Diseño Arquitectónico</span>
+              <span>BIM ArchiCAD / Revit</span>
+              <span>Modelado 3D</span>
+            </div>
+            <a href="https://wa.me/56971089393?text=Hola%20Adolfo%2C%20te%20escribo%20desde%20pardearquitectos.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <i class="fa-brands fa-whatsapp"></i> +56 9 7108 9393
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="preguntas" class="section">
+    <div class="container">
+      <div class="text-center">
+        <span class="eyebrow" style="justify-content:center;">Preguntas frecuentes</span>
+        <h2 class="section-title">Dudas típicas antes de partir</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-trigger" aria-expanded="true">
+            <span>¿Qué necesito tener para cotizar un Estudio de Cabida?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Solo la dirección exacta o el Rol de Avalúo del terreno y contarnos qué objetivo tienes (comprar, vender o construir). Si ya cuentas con el Certificado de Informaciones Previas (CIP), avanzamos aún más rápido; si no lo tienes, te indicamos cómo pedirlo en la municipalidad.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>¿Cuál es la diferencia entre el Diagnóstico Express (9 UF) y el Estudio de Cabida 3D (20 UF)?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            El Diagnóstico Express valida rápido la normativa y te dice cuántos metros cuadrados y qué usos admite el terreno en un resumen PDF + reunión de 30 minutos. El Estudio de Cabida 3D suma el modelado volumétrico tridimensional con topografía, rasantes, distanciamientos y una Memoria Técnica completa para presentar a socios, bancos o compradores.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Si hago un Estudio de Cabida con ustedes, ¿después pueden diseñar el proyecto completo?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Sí. De hecho, hacer primero la cabida te ahorra tiempo y plata en el diseño arquitectónico porque partimos el anteproyecto con la normativa 100% despejada. Además, si sigues con el Diseño Arquitectónico con PARDE, descontamos parte del diagnóstico en los honorarios del anteproyecto.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>¿Trabajan solo en Santiago y Valparaíso o también en otras regiones?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Hacemos visitas a terreno directas en la Región Metropolitana y la Región de Valparaíso (Viña del Mar, Concón, Villa Alemana, Quilpué, Valparaíso y alrededores). Para el resto de Chile realizamos estudios de cabida, auditorías normativas y diseño arquitectónico de manera remota con el mismo rigor.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contacto" class="section section-surface">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-form-card">
+          <span class="eyebrow">Hablemos de tu terreno o proyecto</span>
+          <h2 class="section-title" style="font-size:2.1rem;">Envíanos tu caso en 1 minuto</h2>
+          <p style="color:var(--ink-soft); margin-bottom:24px;">
+            Completa estos datos y envíalos directo por WhatsApp o correo con todo ordenado. Respondemos el mismo día hábil.
+          </p>
+
+          <form id="pardeContactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactoNombre">Tu nombre *</label>
+                <input type="text" id="contactoNombre" class="form-control" placeholder="Ej. Camila Rojas" required>
+              </div>
+              <div class="form-group">
+                <label for="contactoEmail">Tu correo (opcional)</label>
+                <input type="email" id="contactoEmail" class="form-control" placeholder="camila@correo.cl">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactoServicio">¿Qué necesitas?</label>
+                <select id="contactoServicio" class="form-control">
+                  <option value="Diagnóstico Express (desde 9 UF + IVA)">Diagnóstico Express de Terreno (desde 9 UF + IVA)</option>
+                  <option value="Estudio de Cabida 3D (desde 20 UF + IVA)">Estudio de Cabida 3D (desde 20 UF + IVA)</option>
+                  <option value="Dossier Comercial 3D (desde 45 UF + IVA)">Dossier Comercial 3D para venta (desde 45 UF + IVA)</option>
+                  <option value="Dossier Comercial + Asesoría de Cierre">Dossier Comercial + Asesoría de Cierre</option>
+                  <option value="Diseño Arquitectónico Integral">Diseño Arquitectónico (Casa, Edificio o Local)</option>
+                  <option value="Otra consulta técnica">Otra consulta técnica / normativa</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactoComuna">Comuna del terreno o proyecto</label>
+                <input type="text" id="contactoComuna" class="form-control" placeholder="Ej. Providencia, Concón, Villa Alemana">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactoMensaje">Cuéntanos brevemente (Rol, m² aprox. o idea)</label>
+              <textarea id="contactoMensaje" rows="3" class="form-control" placeholder="Ej. Tengo un terreno de 650 m² y quiero saber si conviene construir casa o subdividir..."></textarea>
+            </div>
+
+            <div class="contact-actions-row">
+              <button type="button" id="btnSendWhatsApp" class="btn btn-whatsapp btn-block">
+                <i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp
+              </button>
+              <button type="button" id="btnSendEmail" class="btn btn-dark btn-block">
+                <i class="fa-regular fa-envelope"></i> Enviar por Correo
+              </button>
+            </div>
+            <button type="button" id="btnCopyMessage" class="btn btn-outline btn-sm btn-block mt-2">
+              <i class="fa-regular fa-copy"></i> Copiar texto del mensaje
+            </button>
+          </form>
+        </div>
+
+        <aside class="contact-side-card">
+          <div>
+            <span class="eyebrow eyebrow-light">Contacto directo</span>
+            <h3 style="font-size:1.75rem; color:#fff; margin-bottom:10px;">Conversa directo con los arquitectos</h3>
+            <p style="color:#C8CDC2; font-size:0.94rem;">
+              Sin intermediarios ni ejecutivos de call center. Revisamos tu caso directamente contigo.
+            </p>
+          </div>
+
+          <a href="https://calendar.app.google/jpTbRo1u6oxTrh5z9" target="_blank" rel="noopener" class="btn btn-primary btn-lg btn-block">
+            <i class="fa-regular fa-calendar-check"></i> Agendar reunión de 15 min gratis
+          </a>
+
+          <div class="contact-channel">
+            <i class="fa-brands fa-whatsapp"></i>
             <div>
-                <span class="section-subtitle">PLANES DE CONTRATACIÓN</span>
-                <h2 class="section-title">Estructura transparente de entregables</h2>
+              <strong>WhatsApp directo</strong>
+              <a href="https://wa.me/56950196861" target="_blank" rel="noopener">Sebastián Vera: +56 9 5019 6861</a>
+              <a href="https://wa.me/56971089393" target="_blank" rel="noopener">Adolfo Henríquez: +56 9 7108 9393</a>
             </div>
-        </div>
-        
-        <div class="project-grid">
-            <div class="project-card plan-card scroll-animate fade-up delay-1">
-                <div class="plan-header">
-                    <h3>Plan Diagnóstico</h3>
-                    <p class="plan-target">Propietarios (Fase 1)</p>
-                    <div class="plan-price">20 UF <span>+ IVA</span></div>
-                </div>
-                <div class="project-info plan-body">
-                    <ul>
-                        <li><i class="fa-solid fa-check"></i> Auditoría Normativa (CIP+PRC+OGUC)</li>
-                        <li><i class="fa-solid fa-check"></i> Cálculo Superficie Útil</li>
-                        <li><i class="fa-solid fa-check"></i> Esquema 3D Básico (Rasantes)</li>
-                        <li><i class="fa-solid fa-check"></i> Memoria Técnica PDF</li>
-                    </ul>
-                    <a href="#contacto" class="btn btn-secondary w-100 mt-4">Contratar Diagnóstico</a>
-                </div>
+          </div>
+
+          <div class="contact-channel">
+            <i class="fa-regular fa-envelope"></i>
+            <div>
+              <strong>Correo oficial</strong>
+              <a href="mailto:contacto@pardearquitectos.com">contacto@pardearquitectos.com</a>
             </div>
-            
-            <div class="project-card plan-card highlight scroll-animate fade-up delay-2">
-                <div class="plan-badge">MÁS SOLICITADO</div>
-                <div class="plan-header">
-                    <h3>Plan Dossier Digital</h3>
-                    <p class="plan-target">Corredores Inmobiliarios (Fase 2)</p>
-                    <div class="plan-price">45 UF <span>+ IVA</span></div>
-                </div>
-                <div class="project-info plan-body">
-                    <ul>
-                        <li><i class="fa-solid fa-check"></i> Todo lo del Plan Diagnóstico</li>
-                        <li><i class="fa-solid fa-check"></i> Página Web Interactiva</li>
-                        <li><i class="fa-solid fa-check"></i> Visor Orbital 3D Paramétrico</li>
-                        <li><i class="fa-solid fa-check"></i> Guía Comercial (Argumentos)</li>
-                    </ul>
-                    <a href="#contacto" class="btn btn-primary w-100 mt-4">Contratar Dossier</a>
-                </div>
+          </div>
+
+          <div class="contact-channel">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Cobertura en Chile</strong>
+              <span>Presencial en Región Metropolitana y Región de Valparaíso · Remoto a todo Chile</span>
             </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
 
-            <div class="project-card plan-card scroll-animate fade-up delay-3">
-                <div class="plan-header">
-                    <h3>Plan Asesor de Cierre</h3>
-                    <p class="plan-target">Blindaje de Negociación (Fase 3)</p>
-                    <div class="plan-price">30 UF <span>+ 0.3% Éxito</span></div>
-                </div>
-                <div class="project-info plan-body">
-                    <ul>
-                        <li><i class="fa-solid fa-check"></i> Todo lo del Plan Dossier Digital</li>
-                        <li><i class="fa-solid fa-check"></i> Asistencia a Reuniones Clave</li>
-                        <li><i class="fa-solid fa-check"></i> Defensa Normativa en Vivo</li>
-                        <li><i class="fa-solid fa-check"></i> Modificaciones 3D Rápidas</li>
-                    </ul>
-                    <a href="#contacto" class="btn btn-secondary w-100 mt-4">Contratar Asesor</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About / Nosotros Section -->
-    <section id="nosotros" class="about-team container scroll-animate fade-up" style="padding: 80px 20px;">
-        <div class="about-intro scroll-animate fade-in" style="max-width: 800px; margin: 0 auto 50px auto; text-align: center;">
-            <span class="section-subtitle" style="justify-content: center;">QUIÉNES SOMOS</span>
-            <h2 class="section-title">El puente entre la arquitectura técnica y el negocio inmobiliario</h2>
-            <p style="color: var(--text-light); font-size: 1.1rem; line-height: 1.6;">
-                En <strong>PARDE Arquitectos</strong> nacimos al detectar que la mayor barrera para transar o evaluar un terreno es la incertidumbre normativa. Nuestro propósito es transformar normativas municipales complejas en <strong>certezas espaciales fotorrealistas</strong>. Combinamos rigor arquitectónico y modelado 3D BIM avanzado para entregar a corredoras, fondos y propietarios el respaldo técnico necesario para desbloquear ventas y no malvender sus activos.
-            </p>
+  <!-- Footer (Zero dead links) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="img/logo_horizontal_white.png" alt="PARDE Arquitectos" class="footer-logo">
+          <p class="footer-desc">
+            Estudios de cabida 3D, auditoría normativa de terrenos y diseño arquitectónico integral en Chile.
+          </p>
         </div>
 
-        <span class="section-subtitle" style="justify-content: center; margin-top: 60px;">NUESTROS FUNDADORES</span>
-        
-        <div class="team-grid">
-            <div class="team-member scroll-animate slide-in-left">
-                <div class="team-info">
-                    <h3>Sebastián M. Vera Muñoz</h3>
-                    <p class="team-role">Director Técnico & Experto Normativo</p>
-                    <p class="team-desc">Arquitecto USACH especialista en gestión DOM, saneamiento normativo (Ley 20.234, DFL 2) y exenciones de cálculo. Lidera viabilidades urbanas en RM y V Región.</p>
-                </div>
-            </div>
-            <div class="team-member scroll-animate slide-in-right delay-2">
-                <div class="team-info">
-                    <h3>Adolfo Henríquez Carvajal</h3>
-                    <p class="team-role">Especialista Modelado 3D & BIM</p>
-                    <p class="team-desc">Arquitecto USACH experto en modelado paramétrico (ArchiCAD/Revit), cabidas espaciales y renderización fotorrealista de alto impacto comercial.</p>
-                </div>
-            </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="estudio-de-cabida.html">Estudios de Cabida 3D</a></li>
+            <li><a href="diseno-arquitectonico.html">Diseño Arquitectónico</a></li>
+            <li><a href="#planes">Planes y Precios</a></li>
+            <li><a href="ejemplo_demo/3_Dossier_Web_Interactivo/dossier-penablanca.html">Caso Real: Peñablanca</a></li>
+          </ul>
         </div>
-    </section>
 
-    <!-- CTA Section -->
-    <section id="contacto" class="cta container scroll-animate fade-up">
-        <div class="cta-background">
-            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Oficina arquitectura">
+        <div>
+          <h4>Guías y Recursos</h4>
+          <ul>
+            <li><a href="guias.html">Centro de Guías</a></li>
+            <li><a href="guia-precio-estudio-de-cabida-chile.html">Cuánto cuesta una cabida</a></li>
+            <li><a href="guia-como-leer-un-cip-chile.html">Cómo leer un CIP</a></li>
+            <li><a href="guia-diseno-arquitectonico-chile.html">Etapas de diseño en Chile</a></li>
+            <li><a href="recursos/Checklist_Certeza_Normativa_Terrenos_PARDE.pdf" target="_blank" rel="noopener">Checklist Terrenos (PDF)</a></li>
+          </ul>
         </div>
-        <div class="cta-content" style="background: rgba(0,0,0,0.7); padding: 40px; border-radius: var(--border-radius); max-width: 500px; backdrop-filter: blur(10px);">
-            <span class="section-subtitle" style="color:white;">INICIE SU AUDITORÍA</span>
-            <h2 class="section-title" style="color:white;">Hablemos de su proyecto</h2>
-            <p style="color:#e0e0e0; margin-bottom: 25px;">La certeza técnica es su mayor valor. Contáctenos para evaluar su terreno.</p>
-            <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-                <!-- LLAVE DE WEB3FORMS (Reemplazar con la tuya) -->
-                <input type="hidden" name="access_key" value="e490e5d7-70f1-4840-95e6-b4c4a9084d18">
-                <!-- Personalización del asunto del correo -->
-                <input type="hidden" name="subject" value="Nuevo Lead desde la Landing Page PARDE">
-                <!-- Honeypot para evitar Spam de Bots -->
-                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
-                <input type="text" name="Nombre"  placeholder="Su Nombre" required style="width:100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: none; font-family: var(--font-sans);">
-                <input type="email" name="email"  placeholder="Su Correo" required style="width:100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: none; font-family: var(--font-sans);">
-                <input type="text" id="asunto-input" name="Asunto"  placeholder="Asunto" required style="width:100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: none; font-family: var(--font-sans);">
-                <textarea name="Mensaje" rows="3" placeholder="Mensaje" style="width:100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: none; font-family: var(--font-sans);"></textarea>
-                <button type="submit" class="btn btn-primary" style="width:100%; border:none; cursor:pointer;">Enviar Mensaje <i class="fa-solid fa-paper-plane"></i></button>
-            </form>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:contacto@pardearquitectos.com"><i class="fa-regular fa-envelope"></i> contacto@pardearquitectos.com</a></li>
+            <li><a href="https://wa.me/56950196861" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +56 9 5019 6861 (Sebastián)</a></li>
+            <li><a href="https://wa.me/56971089393" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +56 9 7108 9393 (Adolfo)</a></li>
+            <li><a href="https://calendar.app.google/jpTbRo1u6oxTrh5z9" target="_blank" rel="noopener"><i class="fa-regular fa-calendar-check"></i> Agendar 15 min gratis</a></li>
+          </ul>
         </div>
-        <div class="cta-contacts">
-            <div class="contact-card">
-                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
-                <div>
-                    <strong>Sebastián: +56 9 5019 6861</strong><br>
-                    <strong>Adolfo: +56 9 7108 9393</strong>
-                </div>
-            </div>
-            <div class="contact-card">
-                <div class="icon-box"><i class="fa-regular fa-envelope"></i></div>
-                <div>
-                    <strong>contacto@pardearquitectos.com</strong>
-                    <p>Santiago & Valparaíso, Chile</p>
-                </div>
-            </div>
-        </div>
-    </section>
+      </div>
 
-    <!-- Footer -->
-    <footer class="footer container">
-        <div class="footer-logo">
-            <h2>PARDE</h2>
-            <span>Arquitectura Técnica &<br>Viabilidad Comercial</span>
-        </div>
-        <div class="footer-links">
-            <h4 style="font-size: 0.85rem; color: #8A9A77; margin-bottom: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em;">Servicios</h4>
-            <ul>
-                <li><a href="#fases">Programa Piloto</a></li>
-                <li><a href="#planes">Planes y Precios</a></li>
-                <li><a href="#nosotros">Quiénes Somos</a></li>
-            </ul>
-        </div>
-                <div class="footer-links">
-            <h4 style="font-size: 0.85rem; color: #8A9A77; margin-bottom: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em;">Especialidades</h4>
-            <ul>
-                <li><a href="#">Saneamiento Normativo</a></li>
-                <li><a href="#">Cabida 3D Paramétrica</a></li>
-                <li><a href="#">Tramitación DOM</a></li>
-            </ul>
-        </div>
-        <div class="footer-links">
-            <h4 style="font-size: 0.85rem; color: #8A9A77; margin-bottom: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em;">Contacto</h4>
-            <ul style="color: #666666; font-size: 0.9rem; line-height: 1.6;">
-                <li style="margin-bottom: 8px;"><i class="fa-solid fa-envelope" style="width:16px; color:#8A9A77;"></i> <a href="mailto:contacto@pardearquitectos.com">contacto@pardearquitectos.com</a></li>
-                <li style="margin-bottom: 8px;"><i class="fa-brands fa-whatsapp" style="width:16px; color:#8A9A77;"></i> <a href="https://wa.me/56950196861" target="_blank">+56 9 5019 6861 (Sebastián)</a></li>
-                <li style="margin-bottom: 8px;"><i class="fa-brands fa-whatsapp" style="width:16px; color:#8A9A77;"></i> <a href="https://wa.me/56971089393" target="_blank">+56 9 7108 9393 (Adolfo)</a></li>
-            </ul>
-        </div>
-    </footer>
+      <div class="footer-bottom">
+        <span>© 2026 PARDE Arquitectos · Santiago y Valparaíso, Chile.</span>
+        <span>Arquitectura técnica, estudios de cabida y diseño BIM.</span>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Scroll Animation Script -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Parallax effect for hero
-            const parallaxBg = document.querySelector('.parallax-bg img');
-            window.addEventListener('scroll', () => {
-                const scrollPosition = window.pageYOffset;
-                if(parallaxBg) {
-                    parallaxBg.style.transform = `translateY(${scrollPosition * 0.4}px)`;
-                }
-            });
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/56950196861?text=Hola%20PARDE%20Arquitectos%2C%20quisiera%20consultar%20por%20un%20estudio%20de%20cabida%20o%20dise%C3%B1o%20arquitect%C3%B3nico." target="_blank" rel="noopener" class="wa-float" aria-label="Escribir por WhatsApp a PARDE Arquitectos">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Consultar por WhatsApp</span>
+  </a>
 
-            // Intersection Observer for scroll animations
-            const observerOptions = {
-                root: null,
-                rootMargin: '0px',
-                threshold: 0.15
-            };
-
-            const observer = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('in-view');
-                    } else {
-                        // Allow re-animation when scrolling back up/down
-                        entry.target.classList.remove('in-view');
-                    }
-                });
-            }, observerOptions);
-
-            const animatedElements = document.querySelectorAll('.scroll-animate');
-            animatedElements.forEach(el => observer.observe(el));
-        });
-    </script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const urlParams = new URLSearchParams(window.location.search);
-            const asunto = urlParams.get('asunto');
-            if (asunto) {
-                const asuntoInput = document.getElementById('asunto-input');
-                if (asuntoInput) asuntoInput.value = asunto;
-                // scroll to contact form smoothly
-                setTimeout(() => {
-                    document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
-                }, 500);
-            }
-        });
-    </script>
-    <script>
-        // Carousel Logic & Dynamic Info Panel
-        document.addEventListener('DOMContentLoaded', () => {
-            const track = document.getElementById('track');
-            const infoPanel = document.getElementById('infoPanel');
-            const dotsNav = document.getElementById('indicators');
-            if(!track || !infoPanel) return;
-
-            const slidesData = [
-                {
-                    img: 'img/analisis_3d/Vista_1/1.png',
-                    title: '1. Terreno Base', desc: 'Modelo georreferenciado exacto.',
-                    normative: [
-                        { icon: 'fa-mountain', label: 'Topografía', value: 'Desnivel de 15 metros' },
-                        { icon: 'fa-road', label: 'Accesibilidad', value: 'Frente predial a vía existente' }
-                    ],
-                    bullet: 'La loma central no es un defecto; es una base estructural natural para escalonamiento.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/1.1.png',
-                    title: '2. Envolvente Teórica', desc: 'Aplicación estricta de normativas del CIP (Zona EX-H2).',
-                    normative: [
-                        { icon: 'fa-ruler-combined', label: 'Límites Volumétricos', value: 'Rasante de 60° (OGUC)' },
-                        { icon: 'fa-arrows-left-right', label: 'Distanciamientos', value: 'Aislado - Retiros mínimos exigidos' }
-                    ],
-                    bullet: 'El polígono amarillo define el volumen intocable para asegurar asoleamiento vecino.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/1.1.1.png',
-                    title: '3. Cabida Volumétrica', desc: 'Volumen máximo edificable y optimización de m2.',
-                    normative: [
-                        { icon: 'fa-chart-pie', label: 'Ocupación de Suelo', value: 'Máximo 40% permitido' },
-                        { icon: 'fa-building', label: 'Constructibilidad', value: 'Optimización al 100% del coeficiente' }
-                    ],
-                    bullet: 'Este volumen demuestra matemáticamente por qué el terreno vale 21.774 UF.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/1.3.png',
-                    title: '4. Análisis Específico (Planta)', desc: 'Planos de ejes y cruces topográficos.',
-                    normative: [
-                        { icon: 'fa-compass-drafting', label: 'Eje A-A\'', value: 'Corte transversal (caída natural)' },
-                        { icon: 'fa-compass-drafting', label: 'Eje B-B\'', value: 'Corte longitudinal (vías estructurantes)' }
-                    ],
-                    bullet: 'Planimetría base para cálculo de movimientos de tierra y muros de contención.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/1.4.png',
-                    title: '5. Corte Transversal (A-A\')', desc: 'Evidencia del desnivel abrupto hacia las laderas.',
-                    normative: [
-                        { icon: 'fa-stairs', label: 'Estrategia', value: 'Aterrazamiento sin infringir rasantes' },
-                        { icon: 'fa-layer-group', label: 'Contención', value: 'Muros regulados por empuje (OGUC)' }
-                    ],
-                    bullet: 'El escalonamiento disminuye drásticamente el costo de excavación profunda.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/1.5.png',
-                    title: '6. Corte Longitudinal (B-B\')', desc: 'Cruce estratégico entre Av. Las Palmas y C. Los Coigües.',
-                    normative: [
-                        { icon: 'fa-sun', label: 'Asoleamiento', value: 'Fachadas expuestas al oriente y poniente' },
-                        { icon: 'fa-tree-city', label: 'Antejardines', value: 'Retiro exigido de 6m hacia vías (CIP)' }
-                    ],
-                    bullet: 'La cresta central (loma) es el área de mayor constructibilidad libre de sombras.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/vias_estructurantes.png',
-                    title: '7. Relación Vial', desc: 'Impacto de la vialidad estructurante en el paño.',
-                    normative: [
-                        { icon: 'fa-road-barrier', label: 'Av. Las Palmas', value: 'Afectación a UP (Perfil de 20m)' },
-                        { icon: 'fa-car', label: 'C. Los Coigües', value: 'Vía consolidada para acceso residencial' }
-                    ],
-                    bullet: 'La expropiación (Rojo) no es pérdida; es la garantía de conectividad directa al Troncal.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/vias_con_volumetria.png',
-                    title: '8. Inserción Urbana', desc: 'Emplazamiento del volumen considerando vialidad.',
-                    normative: [
-                        { icon: 'fa-leaf', label: 'Interfase Urbana', value: 'Antejardín absorbe impacto vial' },
-                        { icon: 'fa-shield-halved', label: 'Mitigación', value: 'Estudio de Impacto sobre Transporte (EISTU)' }
-                    ],
-                    bullet: 'El proyecto dialoga con la escala del barrio sin dar la espalda a la nueva avenida.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/1.12.png',
-                    title: '9. Perspectiva Peatonal', desc: 'Visión a escala humana desde el acceso.',
-                    normative: [
-                        { icon: 'fa-person-walking', label: 'Escala Humana', value: 'Mitigación de fachada masiva' },
-                        { icon: 'fa-eye', label: 'Control Visual', value: 'Transición entre espacio público y privado' }
-                    ],
-                    bullet: 'El aterrazamiento reduce la altura percibida desde la calle.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_1/1.22.png',
-                    title: '10. Patios en Altura', desc: 'Acercamiento a la fachada y volumetría aterrazada.',
-                    normative: [
-                        { icon: 'fa-border-all', label: 'Terrazas Habitables', value: 'Aprovechamiento de la pendiente' },
-                        { icon: 'fa-wind', label: 'Ventilación', value: 'Flujo cruzado garantizado' }
-                    ],
-                    bullet: 'Cada escalón es una terraza vendible con valor premium por vista despejada.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_2/2.png',
-                    title: '11. Vista Posterior (Base)', desc: 'Análisis de las caídas de agua hacia oriente.',
-                    normative: [
-                        { icon: 'fa-water', label: 'Escorrentía', value: 'Caída natural hacia deslindes' },
-                        { icon: 'fa-map-pin', label: 'Límites', value: 'Respeto irrestricto a la topografía' }
-                    ],
-                    bullet: 'El diseño respeta el cauce natural de aguas lluvia.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_2/2.2.png',
-                    title: '12. Sombra y Asoleamiento', desc: 'Proyección sobre la ladera oriente.',
-                    normative: [
-                        { icon: 'fa-cloud-sun', label: 'Restricción Lateral', value: 'Asoleamiento a vecinos garantizado' },
-                        { icon: 'fa-check', label: 'Cumplimiento', value: 'Art. 2.6.3 de la OGUC' }
-                    ],
-                    bullet: 'El polígono cumple a cabalidad con no sombrear predios colindantes.'
-                },
-                {
-                    img: 'img/analisis_3d/Vista_2/2.2.2.png',
-                    title: '13. Integración Paisajística', desc: 'Volumetría final escalonada.',
-                    normative: [
-                        { icon: 'fa-city', label: 'Fachada Escalonada', value: 'Integración natural al perfil del cerro' },
-                        { icon: 'fa-chart-line', label: 'Plusvalía', value: 'Diseño maximiza el retorno sobre inversión' }
-                    ],
-                    bullet: 'Un desarrollo que transforma un cerro difícil en el mejor proyecto de Peña Blanca.'
-                }
-            ];
-
-            // Render Slides
-            slidesData.forEach((s, index) => {
-                const slide = document.createElement('div');
-                slide.className = index === 0 ? 'carousel-slide active' : 'carousel-slide';
-                slide.innerHTML = <img src="" alt="">;
-                track.appendChild(slide);
-
-                const dot = document.createElement('button');
-                dot.className = index === 0 ? 'carousel-dot active' : 'carousel-dot';
-                dot.addEventListener('click', () => moveToSlide(index));
-                dotsNav.appendChild(dot);
-            });
-
-            const slides = Array.from(track.children);
-            const dots = Array.from(dotsNav.children);
-            let currentIndex = 0;
-
-            function renderInfo(index) {
-                const s = slidesData[index];
-                let normativeHtml = '';
-                s.normative.forEach(n => {
-                    normativeHtml += 
-                        <div class="normative-card">
-                            <i class="fa-solid "></i>
-                            <div class="normative-text">
-                                <h6></h6>
-                                <p></p>
-                            </div>
-                        </div>;
-                });
-
-                infoPanel.innerHTML = 
-                    <div class="info-header" style="opacity: 0; transform: translateY(10px); transition: all 0.4s ease;">
-                        <h4></h4>
-                        <p></p>
-                    </div>
-                    <div class="normative-grid" style="opacity: 0; transform: translateY(10px); transition: all 0.4s ease 0.1s;">
-                        
-                    </div>
-                    <div class="info-bullet" style="opacity: 0; transform: translateY(10px); transition: all 0.4s ease 0.2s;">
-                        ""
-                    </div>
-                ;
-
-                // Trigger animation
-                setTimeout(() => {
-                    Array.from(infoPanel.children).forEach(child => {
-                        child.style.opacity = '1';
-                        child.style.transform = 'translateY(0)';
-                    });
-                }, 50);
-            }
-
-            function moveToSlide(index) {
-                if (index === currentIndex) return;
-                slides[currentIndex].classList.remove('active');
-                dots[currentIndex].classList.remove('active');
-                
-                slides[index].classList.add('active');
-                dots[index].classList.add('active');
-                currentIndex = index;
-                renderInfo(index);
-            }
-
-            document.getElementById('btnNext').addEventListener('click', () => {
-                const nextIndex = (currentIndex === slidesData.length - 1) ? 0 : currentIndex + 1;
-                moveToSlide(nextIndex);
-            });
-
-            document.getElementById('btnPrev').addEventListener('click', () => {
-                const prevIndex = (currentIndex === 0) ? slidesData.length - 1 : currentIndex - 1;
-                moveToSlide(prevIndex);
-            });
-
-            // Initial render
-            renderInfo(0);
-        });
-
-            const dots = Array.from(dotsNav.children);
-            let currentIndex = 0;
-
-            function moveToSlide(index) {
-                if (index === currentIndex) return;
-                slides[currentIndex].classList.remove('active');
-                dots[currentIndex].classList.remove('active');
-                
-                slides[index].classList.add('active');
-                dots[index].classList.add('active');
-                currentIndex = index;
-            }
-
-            nextButton.addEventListener('click', () => {
-                const nextIndex = (currentIndex === slides.length - 1) ? 0 : currentIndex + 1;
-                moveToSlide(nextIndex);
-            });
-
-            prevButton.addEventListener('click', () => {
-                const prevIndex = (currentIndex === 0) ? slides.length - 1 : currentIndex - 1;
-                moveToSlide(prevIndex);
-            });
-        });
-    </script>
+  <script src="js/parde.js"></script>
 </body>
 </html>
